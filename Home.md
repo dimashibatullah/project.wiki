@@ -17,3 +17,29 @@ total belanja diatas Rp. 200000 â‡’ diskon 5%, total belanja diatas Rp. 300000 â
 
 ## C. Flowchart
 <img width="444" alt="flow chart" src="https://user-images.githubusercontent.com/128948493/230626067-b51dddc5-3905-4a82-91af-b452596aeeb2.png">
+
+## D. Explanation Function
+add_item() = method yang digunakan untuk menambahkan item pembelian
+dengan format: `add_item(nama item,  jumlah item, harga item)`
+
+update_item_name() = method yang digunakan untuk mengganti nama item yang ada di list pembelian
+dengan format: `update_item_name(nama item, update nama item)`
+
+update_item_qty() = method yang digunakan untuk mengganti jumlah item yang ada di list pembelian
+dengan format: `update_item_qty(nama item, update jumlah item`
+
+update_item_price() = method yang digunakan untuk mengganti harga item yang ada di list pembelian dengan format: `update_item_price(nama item, update harga item)`
+
+delete_item() = method yang digunakan untuk menghapus salah satu item beserta jumlah item dan harga per item nya
+dengan format: `delete_item(nama item)`
+
+reset_transaction() = method yang digunakan untuk menghapus seluruh item pembelian
+dengan format: `reset_transaction()`
+
+check_order() = method yang digunakan untuk menampilkan seluruh item pembelian
+dengan format: `check_order()`
+
+total_price() - method yang digunakan untuk menghitung harga seluruh item pembelian serta dikurang dengan diskon jika total harga sesuai ketentuan
+dengan format: `total_price()`
+
+E. Test Case Documentation
