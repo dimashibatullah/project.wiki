@@ -1,0 +1,18 @@
+# Python Project Pacmann - Super Cashier
+
+## A. Background Project
+Semakin besar suatu perusahaan, maka dibutuhkan fasilitas yang lebih efektif dan efisien sehingga dapat menunjang kinerja dari perusahaan tersebut. Pada kasus ini, terdapat supermarket besar di salah satu kota di Indonesia yang memiliki suatu problem pada sistem pelayanannya. karena pada saat ini sistem pelayanan kasirnya dilakukan secara offline, sehingga jika di suatu hari terdapat banyak pembeli, maka  banyak custumer akan mengantri untuk melakukan pembayaran yang membuat sistem pelayanan kasirnya menjadi tidak efisien. oleh karena itu, pemilik dari perusahaan tersebut ingin melakukan improvement pada sistem pelayanan kasir sehingga customer yang tidak berada di kota supermarket tersebut tetap bisa membeli barang-barang disana. maka dari itu kami selaku programmer yang dipilih oleh pemilik supermarket tersebut untuk membuat program yang memudahkan custumer untuk melakukan pembelian.
+
+## B. Requirements
+* membuat fitur bagi customer untuk membuat id transaksi
+* membuat fitur bagi customer untuk memasukan nama item, jumlah item dan harga per item pembelian
+* membuat fitur bagi customer untuk update nama item jika terjadi kesalahan input nama item
+* membuat fitur bagi customer untuk update jumlah item jika terjadi kesalahan input jumlah item
+* membuat fitur bagi customer untuk update harga per item jika terjadi kesalahan input harga per item
+* membuat fitur bagi customer untuk menghapus salah satu item
+* membuat fitur bagi customer untuk menghapus seluruh item jika ingin melakukan pembatalan pembelian
+* membuat fitur bagi customer untuk melihat seluruh pembelian
+* membuat fitur bagi customer untuk menampilkan total harga pembelian setelah di potong jika mendapatkan diskon.Dengan ketentuan diskon sebagai berikut:
+total belanja diatas Rp. 200000 ⇒ diskon 5%, total belanja diatas Rp. 300000 ⇒ diskon 8%, total belanja diatas Rp. 500000 ⇒ diskon 10%
+
+## C. Flowchart
