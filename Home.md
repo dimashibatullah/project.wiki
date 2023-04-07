@@ -16,3 +16,4 @@ Semakin besar suatu perusahaan, maka dibutuhkan fasilitas yang lebih efektif dan
 total belanja diatas Rp. 200000 ⇒ diskon 5%, total belanja diatas Rp. 300000 ⇒ diskon 8%, total belanja diatas Rp. 500000 ⇒ diskon 10%
 
 ## C. Flowchart
+<img width="444" alt="flow chart" src="https://user-images.githubusercontent.com/128948493/230626067-b51dddc5-3905-4a82-91af-b452596aeeb2.png">
