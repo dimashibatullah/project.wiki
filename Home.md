@@ -1,3 +1,4 @@
+
 # Python Project Pacmann - Super Cashier
 
 ## A. Background Project
@@ -19,27 +20,63 @@ total belanja diatas Rp. 200000 â‡’ diskon 5%, total belanja diatas Rp. 300000 â
 <img width="444" alt="flow chart" src="https://user-images.githubusercontent.com/128948493/230626067-b51dddc5-3905-4a82-91af-b452596aeeb2.png">
 
 ## D. Explanation Function
-add_item() = method yang digunakan untuk menambahkan item pembelian
-dengan format: `add_item(nama item,  jumlah item, harga item)`
+`add_item(nama item,  jumlah item, harga item)` = method yang digunakan untuk menambahkan item pembelian, kemudian itemnya di masukan ke sebuah list tabel
 
-update_item_name() = method yang digunakan untuk mengganti nama item yang ada di list pembelian
-dengan format: `update_item_name(nama item, update nama item)`
+<img width="383" alt="def update item name" src="https://user-images.githubusercontent.com/128948493/230691154-325d4d34-a70c-457a-8b56-a65151999a66.png">
 
-update_item_qty() = method yang digunakan untuk mengganti jumlah item yang ada di list pembelian
-dengan format: `update_item_qty(nama item, update jumlah item`
 
-update_item_price() = method yang digunakan untuk mengganti harga item yang ada di list pembelian dengan format: `update_item_price(nama item, update harga item)`
+`update_item_name(nama item, update nama item)` = method yang digunakan untuk mengganti nama item yang ada di list pembelian
 
-delete_item() = method yang digunakan untuk menghapus salah satu item beserta jumlah item dan harga per item nya
-dengan format: `delete_item(nama item)`
+<img width="523" alt="def add item" src="https://user-images.githubusercontent.com/128948493/230690980-ca2b5f26-7336-4f29-b4cd-43b323981b88.png">
 
-reset_transaction() = method yang digunakan untuk menghapus seluruh item pembelian
-dengan format: `reset_transaction()`
 
-check_order() = method yang digunakan untuk menampilkan seluruh item pembelian
-dengan format: `check_order()`
 
-total_price() - method yang digunakan untuk menghitung harga seluruh item pembelian serta dikurang dengan diskon jika total harga sesuai ketentuan
-dengan format: `total_price()`
+
+
+`update_item_qty(nama item, update jumlah item)` = method yang digunakan untuk mengganti jumlah item yang ada di list pembelian
+
+<img width="402" alt="def update item qty" src="https://user-images.githubusercontent.com/128948493/230691272-058c06cc-3156-4401-a43c-b15f5c6eabc1.png">
+
+
+
+
+
+`update_item_price(nama item, update harga item)` = method yang digunakan untuk mengganti harga item yang ada di list pembelian
+
+<img width="430" alt="def update item price" src="https://user-images.githubusercontent.com/128948493/230691363-1b616a58-8efd-48e2-bb66-e619f4f1e850.png">
+
+
+
+
+
+`delete_item(nama item)` = method yang digunakan untuk menghapus salah satu item beserta jumlah item dan harga per item nya
+
+<img width="425" alt="def delete item" src="https://user-images.githubusercontent.com/128948493/230691395-8c48dafe-7c42-461f-ba42-00ef3f9167b9.png">
+
+
+
+
+
+`reset_transaction()` = method yang digunakan untuk menghapus seluruh item pembelian
+
+<img width="332" alt="def reser transaction" src="https://user-images.githubusercontent.com/128948493/230691426-bf34f0be-7a23-4060-9a92-8b85d3f6b9dc.png">
+
+
+
+
+
+`check_order()` = method yang digunakan untuk menampilkan seluruh item pembelian
+
+<img width="566" alt="def check order" src="https://user-images.githubusercontent.com/128948493/230691450-8e51bb90-ddd3-4484-91c2-7843d821e763.png">
+
+
+
+
+
+`total_price()` = method yang digunakan untuk menghitung harga seluruh item pembelian serta dikurang dengan diskon jika total harga sesuai ketentuan
+
+<img width="459" alt="def total_price1" src="https://user-images.githubusercontent.com/128948493/230691485-38290921-8453-4132-8936-4f9dcf0c8de2.png">
+<img width="440" alt="def total_price2" src="https://user-images.githubusercontent.com/128948493/230691492-711d9444-7996-4a17-8e19-4109ce2becbf.png">
+
 
 E. Test Case Documentation
