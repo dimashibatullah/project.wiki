@@ -76,7 +76,67 @@ total belanja diatas Rp. 200000 â‡’ diskon 5%, total belanja diatas Rp. 300000 â
 `total_price()` = method yang digunakan untuk menghitung harga seluruh item pembelian serta dikurang dengan diskon jika total harga sesuai ketentuan
 
 <img width="459" alt="def total_price1" src="https://user-images.githubusercontent.com/128948493/230691485-38290921-8453-4132-8936-4f9dcf0c8de2.png">
+
 <img width="440" alt="def total_price2" src="https://user-images.githubusercontent.com/128948493/230691492-711d9444-7996-4a17-8e19-4109ce2becbf.png">
 
 
-E. Test Case Documentation
+## E. Test Case Documentation
+
+### Test 1
+Customer ingin menambahkan dua item baru menggunakan method `add_item()`. Item yang ditambahkan adalah sebagai berikut:
+* Nama item: Ayam Goreng, Qty: 2, Harga: 20000
+* Nama item: Pasta Gigi, Qty: 3, Harga: 15000
+
+Input:
+
+<img width="264" alt="input test 1" src="https://user-images.githubusercontent.com/128948493/230749081-3013ed1f-d112-471b-8984-965138c58a62.png">
+
+
+Output:
+
+<img width="394" alt="output test 1" src="https://user-images.githubusercontent.com/128948493/230749088-d972e817-f4c8-4923-a3da-e73ee1d73a26.png">
+
+
+
+### Test 2
+Ternyata costumer salah membeli salah satu item dari belanjaan yang sudah ditambahkan, maka customer menggunakan method `delete_item` untuk menghapus item. Item yang ingin dihapus adalah Pasta Gigi.
+
+Input:
+
+<img width="260" alt="input test 2" src="https://user-images.githubusercontent.com/128948493/230749169-8f61ce16-5104-42ee-b51e-e7db01d597ee.png">
+
+
+Output:
+
+<img width="389" alt="output test 2" src="https://user-images.githubusercontent.com/128948493/230749175-c36f905d-36e6-4c49-9f9b-8c5f61ef725e.png">
+
+
+### Test 3
+Ternyata setelah dipikir-pikir customer salah memasukan item yang ingin dibelanjakan! Dari pada menghapusnya satu-satu, maka customer cukup menggunakan method `reset_transaction()` untuk menghapus semua item yang sudah ditambahkan.
+
+Input:
+
+<img width="258" alt="input test 3" src="https://user-images.githubusercontent.com/128948493/230749178-f66ce6bd-d997-462e-b411-3fce81061e30.png">
+
+
+Output:
+
+<img width="392" alt="output test 3" src="https://user-images.githubusercontent.com/128948493/230749181-9dfc985b-37dd-4ec7-a7d8-871488acf5e6.png">
+
+
+### Test 4
+Setelah customer selesai berbelanja, akan menghitung total belanja yang harus dibayarkan menggunakan method `total_price()`. Sebelum mengeluarkan output total belanja akan menampilkan item item yang dibeli
+
+Input:
+
+<img width="271" alt="input test 4" src="https://user-images.githubusercontent.com/128948493/230749184-58f087d7-3d38-449e-b5d8-ea24f05127af.png">
+
+
+Output: 
+
+<img width="641" alt="output test 4" src="https://user-images.githubusercontent.com/128948493/230749187-68648a84-ed6a-454b-a48b-15ddcbae1172.png">
+
+
+
+
+
